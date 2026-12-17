@@ -1,0 +1,32 @@
+========================================================================
+GharRakshak AI | No-Camera Elder Safety | SIMULATED sensor data
+========================================================================
+
+[07:30] HIGH  Risk Score: 45/100
+   -> Kitchen gas bahut zyada - leak ho sakta hai
+   -> Prediction: agle ghante temperature lagbhag 26.5 C ho sakta hai
+
+[14:30] MEDIUM  Risk Score: 35/100
+   -> 120 minute se koi harkat nahi, routine ke khilaf
+   -> Prediction: agle ghante temperature lagbhag 35.3 C ho sakta hai
+
+[15:00] HIGH  Risk Score: 60/100
+   -> Room temperature khatarnak zyada (heat risk)
+   -> 150 minute se koi harkat nahi, routine ke khilaf
+   -> Prediction: agle ghante temperature lagbhag 44.5 C ho sakta hai
+
+[15:30] HIGH  Risk Score: 60/100
+   -> Room temperature khatarnak zyada (heat risk)
+   -> 180 minute se koi harkat nahi, routine ke khilaf
+   -> Prediction: agle ghante temperature lagbhag 44.5 C ho sakta hai
+
+[21:30] MEDIUM  Risk Score: 35/100
+   -> 120 minute se koi harkat nahi, routine ke khilaf
+   -> Prediction: agle ghante temperature lagbhag 27.2 C ho sakta hai
+
+------------------------------------------------------------------------
+Summary: 5 alert slots | Critical: 0
+Energy waste: raat ko khaali room me fan 4 slots on raha
+Saving estimate: ~4.5 kWh/month = lagbhag Rs 32/month
+Note: Ye simulated prototype hai, real hardware roadmap README me hai.
+Report saved: safety_report.csv
